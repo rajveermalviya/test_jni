@@ -15,13 +15,11 @@ void main(List<String> args) {
       androidSdkConfig: AndroidSdkConfig(addGradleDeps: true),
       sourcePath: [packageRoot.resolve('android/app/src/main/java')],
       classes: [
+        'com.example.test_jni.MainActivity',
+        'com.example.test_jni.AndroidIntentListener',
+        'io.flutter.embedding.android.FlutterActivity',
+        'android.content.Intent',
         'android.app.Activity',
-        'android.widget.Toast',
-        'java.lang.Runnable',
-        // 'androidx.emoji2.text.EmojiCompat', // From gradle's compile classpath
-        // 'androidx.emoji2.text.DefaultEmojiCompatConfig', // From gradle's compile classpath
-        // 'android.os.Build', // from gradle's compile classpath
-        // 'java.util.HashMap', // from gradle's compile classpath
       ],
     ),
   );
